@@ -23,7 +23,7 @@ Here are 5 lessons on using what worked before without getting burned by it.
 
 Ever walked into a tough conversation and forgotten everything you're good at?
 
-Alexandra Carter's MasterClass course, Negotiate to Win, has an explanation: stress can make you forget the times you've solved difficult problems.
+Alexandra Carter has an explanation: stress can make you forget the times you've solved difficult problems.
 
 The fix is one question: "How have I handled something like this successfully in the past?"
 
