@@ -23,7 +23,7 @@ Here are 5 lessons on using what worked before without getting burned by it.
 
 Ever walked into a tough conversation and forgotten everything you're good at?
 
-Alexandra Carter's MasterClass course, [Negotiate to Win](https://www.masterclass.com/certificates/negotiate-to-win-essentials-for-leaders), has an explanation: stress can make you forget the times you've solved difficult problems.
+Alexandra Carter's MasterClass course, Negotiate to Win, has an explanation: stress can make you forget the times you've solved difficult problems.
 
 The fix is one question: "How have I handled something like this successfully in the past?"
 
@@ -53,7 +53,7 @@ Which brings us to the problem I promised you.
 
 Your brain loves a match. When something new looks like something old, it grabs the old answer.
 
-A [Harvard Business Review article](https://hbr.org/2009/02/why-good-leaders-make-bad-decisions) by Andrew Campbell, Jo Whitehead and Sydney Finkelstein calls this pattern recognition, and says it's normally reliable. A chess master can use it to choose a strong move in as little as six seconds.
+A Harvard Business Review article by Andrew Campbell, Jo Whitehead and Sydney Finkelstein calls this pattern recognition, and says it's normally reliable. A chess master can use it to choose a strong move in as little as six seconds.
 
 So where does it go wrong?
 
