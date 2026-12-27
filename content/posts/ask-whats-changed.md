@@ -27,7 +27,7 @@ Alexandra Carter has an explanation: stress can make you forget the times you've
 
 The fix is one question: "How have I handled something like this successfully in the past?"
 
-Then write the answer down. Why? Because, as the lesson puts it, "Past success is proof. And it's often a blueprint for the future."
+Then write the answer down. Why? Because, as she puts it, "Past success is proof. And it's often a blueprint for the future."
 
 Say you're about to pitch a bigger project to a client. You could walk in hoping they like you. Or you could walk in with a list of results you've already delivered.
 
@@ -39,7 +39,7 @@ Past success is proof. Write it down before you need it.
 
 Every win has two parts. There's the plan you followed, and there's what you brought to it.
 
-The course tells you to lean into what makes you effective, whether you're a natural charmer, a careful researcher or a great listener. Using someone else's negotiation style, it says, is like wearing a suit that doesn't fit.
+Carter tells you to lean into what makes you effective, whether you're a natural charmer, a careful researcher or a great listener. Using someone else's negotiation style, she says, is like wearing a suit that doesn't fit.
 
 Now stretch that idea a little. Your OWN old plan can stop fitting too.
 
