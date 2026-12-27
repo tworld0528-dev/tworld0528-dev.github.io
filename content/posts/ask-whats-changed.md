@@ -115,3 +115,5 @@ Here's the whole thing in four steps:
 Now it's your turn. Pick ONE decision you're about to make because "it worked last time." Grab a sheet of paper and write down three things that are different now.
 
 Do it before you say yes.
+
+*A note on how this got written: I used Claude to help me write this.*
