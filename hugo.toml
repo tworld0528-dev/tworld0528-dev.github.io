@@ -1,0 +1,45 @@
+# ─── Edit these first ────────────────────────────────────────────
+baseURL = 'https://tworld0528-dev.github.io/'   # change this if you move to your own domain
+title   = 'Takashi'                # shown at the top of every page
+
+locale        = 'en'
+timeZone      = 'Asia/Tokyo'
+enableRobotsTXT = true
+disableKinds  = ['taxonomy', 'term']
+
+[params]
+  description = 'Essays on writing, expertise and building with AI.'
+  author      = 'Takashi'
+  # Your Buttondown username. While this is empty, the signup box stays hidden.
+  buttondown  = ''
+  # How many posts to list under "Recent" on the home page
+  recentCount = 15
+
+# ─── Top menu ────────────────────────────────────────────────────
+[[menus.main]]
+  name = 'About'
+  pageRef = '/about'
+  weight = 10
+[[menus.main]]
+  name = 'All posts'
+  pageRef = '/posts'
+  weight = 20
+
+# ─── You can leave everything below alone ────────────────────────
+[params.dates]
+  long  = '2 January 2006'
+  short = '2 Jan 2006'
+
+[permalinks.page]
+  posts = '/:slugorcontentbasename/'
+
+[outputs]
+  home    = ['html', 'rss']
+  section = ['html']
+
+[markup.goldmark.renderer]
+  unsafe = true            # allows HTML inside your own posts
+[markup.goldmark.extensions.typographer]
+  disable = false
+[markup.highlight]
+  noClasses = false

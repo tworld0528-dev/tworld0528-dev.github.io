@@ -1,0 +1,4 @@
+{{- $href := .Destination | safeURL -}}
+{{- if and (hasPrefix .Destination "/") (not (hasPrefix .Destination "//")) }}{{ $href = strings.TrimPrefix "/" .Destination | relURL }}{{ end -}}
+<a href="{{ $href }}"{{ with .Title }} title="{{ . }}"{{ end }}>{{ .Text }}</a>
+{{- "" -}}

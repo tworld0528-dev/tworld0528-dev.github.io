@@ -1,0 +1,13 @@
+{{ define "main" }}
+<header class="post-head"><h1>{{ .Title }}</h1></header>
+{{ range .RegularPages.GroupByDate "2006" }}
+<section class="year">
+  <h2 class="label">{{ .Key }}</h2>
+  <ul>
+    {{ range .Pages }}
+    <li><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2 Jan" }}</time><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+    {{ end }}
+  </ul>
+</section>
+{{ end }}
+{{ end }}

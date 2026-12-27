@@ -1,0 +1,2 @@
+{{- $id := printf "note-%d" .Ordinal -}}
+<label class="note-mark" for="{{ $id }}" title="Show note">{{ add .Ordinal 1 }}</label><input class="note-toggle" type="checkbox" id="{{ $id }}" aria-label="Show note {{ add .Ordinal 1 }}"><small class="note"><b>{{ add .Ordinal 1 }}</b> {{ .Inner | strings.TrimSpace | markdownify }}</small>

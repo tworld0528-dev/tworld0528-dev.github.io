@@ -1,0 +1,8 @@
+{{ with site.Params.buttondown }}
+<form class="signup" action="https://buttondown.com/api/emails/embed-subscribe/{{ . }}" method="post">
+  <label for="email">Get new posts by email</label>
+  <input type="email" name="email" id="email" placeholder="you@example.com" autocomplete="email" required>
+  <input type="hidden" name="embed" value="1">
+  <button type="submit">Subscribe</button>
+</form>
+{{ end }}
