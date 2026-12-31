@@ -5,6 +5,8 @@ description: "The win that gives you proof can also hide what’s new."
 featured: true
 draft: false
 ---
+![Line drawing of a dotted road that passes a check mark sign and stops at a barrier, where the middle of the bridge has fallen. A flag stands on the far side.](/images/ask-whats-changed.png)
+
 Hey there!
 
 Think about the last big thing you pulled off in your business. Maybe you landed a client you thought was out of reach. Maybe a launch went better than you'd hoped.

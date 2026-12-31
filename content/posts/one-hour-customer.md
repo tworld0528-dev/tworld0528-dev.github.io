@@ -5,6 +5,8 @@ description: "You need one hour as your own customer."
 featured: true
 draft: false
 ---
+![Line drawing of a small shop with its door open and a clock above it with one hour marked. A dotted path leads to the doormat.](/images/one-hour-customer.png)
+
 Hey there!
 
 When was the last time you bought from yourself?
