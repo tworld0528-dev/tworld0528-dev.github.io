@@ -62,9 +62,9 @@ Do it while it's happening. Ten minutes later, your brain will start making excu
 
 So what did Chesky run into?
 
-Prices that jumped at checkout. Unreasonable lists of chores before leaving. Large cleaning fees.
+Unreasonable lists of chores before leaving. Large cleaning fees.
 
-Guests had ALREADY complained about those things. He wasn't discovering a secret. He was finally standing where they stood.
+Guests had ALREADY complained about those things, and about prices that jumped at checkout. He wasn't discovering a secret. He was finally standing where they stood.
 
 And those were the problems people spoke up about. What about the ones they don't?
 
