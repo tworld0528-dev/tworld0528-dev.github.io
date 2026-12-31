@@ -4,6 +4,8 @@ date: 2026-12-27T09:00:00+09:00
 description: "The win that gives you proof can also hide what’s new."
 featured: true
 draft: false
+shareImage: "images/ask-whats-changed-share.png"
+shareImageAlt: "Line drawing of a dotted road that passes a check mark sign and stops at a barrier, where the middle of the bridge has fallen. A flag stands on the far side."
 ---
 ![Line drawing of a dotted road that passes a check mark sign and stops at a barrier, where the middle of the bridge has fallen. A flag stands on the far side.](/images/ask-whats-changed.png)
 

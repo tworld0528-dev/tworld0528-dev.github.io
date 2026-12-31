@@ -4,6 +4,8 @@ date: 2026-12-31T11:46:00+09:00
 description: "You need one hour as your own customer."
 featured: true
 draft: false
+shareImage: "images/one-hour-customer-share.png"
+shareImageAlt: "Line drawing of a small shop with its door open and a clock above it with one hour marked. A dotted path leads to the doormat."
 ---
 ![Line drawing of a small shop with its door open and a clock above it with one hour marked. A dotted path leads to the doormat.](/images/one-hour-customer.png)
 
