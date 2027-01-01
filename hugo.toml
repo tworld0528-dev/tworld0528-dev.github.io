@@ -8,7 +8,7 @@ enableRobotsTXT = true
 disableKinds  = ['taxonomy', 'term']
 
 [params]
-  description = 'Essays on writing, expertise and building with AI.'
+  description = 'A mental upgrade for clarity and creativity, so driving innovation feels joyful, not draining.'
   author      = 'Takashi'
   # Your Buttondown username. While this is empty, the signup box stays hidden.
   buttondown  = ''
